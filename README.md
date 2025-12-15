@@ -30,7 +30,7 @@ The raw dataset required preprocessing due to inconsistent formatting, missing v
 - NumPy
 - Matplotlib
 - Jupyter Notebook
-- Excel (for quick validation checks)
+
 
 ---
 
