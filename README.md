@@ -58,6 +58,4 @@ The raw dataset required preprocessing due to inconsistent formatting, missing v
 - Several products consistently underperformed and may require review
 - Clear patterns emerged that could inform staffing and inventory planning
 
----
 
-## Project Structure
